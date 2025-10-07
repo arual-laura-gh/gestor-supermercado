@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+.elnavbar{
+background-color: #20caca !important;
+font-weight: bold;
+width: 100%;
+text-align: right !important;
+   }
+
+@media (max-width: 767.98px) {
+    .navbar-brand.d-md-none {
+        white-space: normal !important; 
+        width: 100%;
+        text-align: center;
+        font-size: 1rem; 
+    }
+ }
+
+h1{
+color: #20caca;
+text-align: center;
+font-weight: bold;
+  }
+
+.parrafo{
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  text-align: center;
+   }
+
+
+body {
+  background-color: #232541;
+}  
+
+h2{
+font-weight: bold;
+  }
+
+p{
+  color: white;
+  }
+
+.menu-recuadro {
+  background-color: #ffffff;
+  padding: 20px; /* para que no se arrejunten las letras en el cuadro */
+  border-radius: 10px; /* bordes redondeados */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  max-width: 400px; /* para que no sea muy ancho */
+  margin: 20px auto; /* centrado horizontal */
+}
+
+
+.menu-recuadro ul {
+  list-style-type: none; /* quita los bullets */
+  padding: 0;
+  margin: 0;
+}
+
+.menu-recuadro li {
+  margin-bottom: 10px;
+}
+
+.menu-recuadro li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu-recuadro li a:hover {
+  color: #20caca; /* cambia de color al pasar el mouse */
+}
+
+  .formulario {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+        }
+
+.botonciko {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #20caca!important;
+  color: white;
+  width: 100%; 
+  text-align: center;
+  box-sizing: border-box;
+  display: block; 
+        }
+
+.atras {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #232541 !important;
+  color: white;
+  width: 100%; 
+  text-align: center;
+  box-sizing: border-box;
+  display: block; 
+        }        
+
+.cancelar {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #232541 !important;
+  color: white;
+        }  
+
+.verde {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #20caca !important;
+  color: white;
+        }        
+
+.elfooter {
+  margin-top: auto;
+  width: 100%;
+  background-color: #20caca;
+}
+
+.elfooter p{
+color: white !important;
+}
+
+.elfooter a{
+color: white !important;
+}
+
+.img-thumbnail {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+
+.latabla th {
+    background-color: #20caca !important;
+    color: white !important;
+    vertical-align: middle !important;
+}  
+
+.latabla {
+    background-color: #20caca !important;
+    color: white !important;
+    vertical-align: middle !important;
+}  
+
+.texto{
+padding: 25px;
+}
